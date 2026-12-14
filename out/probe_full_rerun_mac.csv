@@ -1,0 +1,4 @@
+condition,subset,n,classes,balanced_acc,balanced_acc_lo,balanced_acc_hi,auc,auc_lo,auc_hi,shuffled_balanced_acc,shuffled_auc
+full,"all images, 3 sources",3746,3,0.7235,0.6989,0.7498,0.9101,0.8986,0.9207,0.3292,0.4972
+full,"normal images only, center 1 vs 2",1852,2,0.8587,0.8273,0.8901,0.9516,0.9342,0.9672,0.4904,0.4858
+full,"tumor images only, 3 sources",1867,3,0.7116,0.6784,0.7422,0.8887,0.871,0.905,0.3283,0.4934

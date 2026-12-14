@@ -1,0 +1,175 @@
+{
+  "labels": "cls3: 0 normal, 1 benign, 2 malignant",
+  "exact_duplicates": {
+    "pairs": 21,
+    "images": 42,
+    "cross_center": 0,
+    "label_conflict": 2,
+    "same_pseudo_patient_group": 12,
+    "split_by_random_folds": 15,
+    "split_by_grouped_folds": 8,
+    "split_by_c1_folds": 2,
+    "split_by_official": 7
+  },
+  "near_duplicates_r0.98": {
+    "pairs": 37,
+    "images": 68,
+    "cross_center": 0,
+    "label_conflict": 4,
+    "same_pseudo_patient_group": 22,
+    "split_by_random_folds": 27,
+    "split_by_grouped_folds": 13,
+    "split_by_c1_folds": 6,
+    "split_by_official": 11,
+    "exact_duplicate": 21
+  },
+  "near_duplicates_r0.98_not_exact": {
+    "pairs": 16,
+    "images": 26,
+    "cross_center": 0,
+    "label_conflict": 2,
+    "same_pseudo_patient_group": 10,
+    "split_by_random_folds": 12,
+    "split_by_grouped_folds": 5,
+    "split_by_c1_folds": 4,
+    "split_by_official": 4,
+    "exact_duplicate": 0
+  },
+  "auc_effect_of_removing_exact_duplicates": {
+    "largest_absolute_change": 0.006564693838649438,
+    "rows": [
+      {
+        "task": "malig",
+        "arch": "densenet121",
+        "regime": "c1",
+        "role": "in_source",
+        "n_all": 1345,
+        "n_without": 1337,
+        "auc_all": 0.9107,
+        "auc_without_duplicates": 0.9107,
+        "change": -0.0
+      },
+      {
+        "task": "malig",
+        "arch": "densenet121",
+        "regime": "c1",
+        "role": "out_of_source",
+        "n_all": 522,
+        "n_without": 512,
+        "auc_all": 0.7305,
+        "auc_without_duplicates": 0.7239,
+        "change": -0.0066
+      },
+      {
+        "task": "malig",
+        "arch": "resnet18",
+        "regime": "c1",
+        "role": "in_source",
+        "n_all": 1345,
+        "n_without": 1337,
+        "auc_all": 0.8796,
+        "auc_without_duplicates": 0.8796,
+        "change": 0.0
+      },
+      {
+        "task": "malig",
+        "arch": "resnet18",
+        "regime": "c1",
+        "role": "out_of_source",
+        "n_all": 522,
+        "n_without": 512,
+        "auc_all": 0.6744,
+        "auc_without_duplicates": 0.6684,
+        "change": -0.006
+      },
+      {
+        "task": "malig",
+        "arch": "resnet18",
+        "regime": "grouped",
+        "role": "in_source",
+        "n_all": 1867,
+        "n_without": 1849,
+        "auc_all": 0.8734,
+        "auc_without_duplicates": 0.8726,
+        "change": -0.0008
+      },
+      {
+        "task": "malig",
+        "arch": "resnet18",
+        "regime": "random",
+        "role": "in_source",
+        "n_all": 1867,
+        "n_without": 1849,
+        "auc_all": 0.9083,
+        "auc_without_duplicates": 0.9074,
+        "change": -0.0009
+      },
+      {
+        "task": "tumor",
+        "arch": "densenet121",
+        "regime": "c1",
+        "role": "in_source",
+        "n_all": 2938,
+        "n_without": 2910,
+        "auc_all": 0.9017,
+        "auc_without_duplicates": 0.903,
+        "change": 0.0013
+      },
+      {
+        "task": "tumor",
+        "arch": "densenet121",
+        "regime": "c1",
+        "role": "out_of_source",
+        "n_all": 808,
+        "n_without": 794,
+        "auc_all": 0.7674,
+        "auc_without_duplicates": 0.7661,
+        "change": -0.0013
+      },
+      {
+        "task": "tumor",
+        "arch": "resnet18",
+        "regime": "c1",
+        "role": "in_source",
+        "n_all": 2938,
+        "n_without": 2910,
+        "auc_all": 0.8752,
+        "auc_without_duplicates": 0.8761,
+        "change": 0.0009
+      },
+      {
+        "task": "tumor",
+        "arch": "resnet18",
+        "regime": "c1",
+        "role": "out_of_source",
+        "n_all": 808,
+        "n_without": 794,
+        "auc_all": 0.6759,
+        "auc_without_duplicates": 0.674,
+        "change": -0.0019
+      },
+      {
+        "task": "tumor",
+        "arch": "resnet18",
+        "regime": "grouped",
+        "role": "in_source",
+        "n_all": 3746,
+        "n_without": 3704,
+        "auc_all": 0.9022,
+        "auc_without_duplicates": 0.9024,
+        "change": 0.0003
+      },
+      {
+        "task": "tumor",
+        "arch": "resnet18",
+        "regime": "random",
+        "role": "in_source",
+        "n_all": 3746,
+        "n_without": 3704,
+        "auc_all": 0.9199,
+        "auc_without_duplicates": 0.9197,
+        "change": -0.0002
+      }
+    ]
+  }
+}

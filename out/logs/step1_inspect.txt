@@ -1,0 +1,23 @@
+--- step1_inspect: data folder <PROJECT>\BTXRD | output folder <PROJECT>\out
+No dataset.csv or dataset.xlsx under <PROJECT>\BTXRD. Set BTXRD_DIR to the unzipped folder.
+--- step1_inspect: data folder <PROJECT>\BTXRD | output folder <PROJECT>\out
+Read <PROJECT>\BTXRD\dataset.xlsx  rows=3746
+Columns: ['image id', 'center', 'age', 'gender', 'hand', 'ulna', 'radius', 'humerus', 'foot', 'tibia', 'fibula', 'femur', 'hip bone', 'ankle joint', 'knee joint', 'hip joint', 'wrist joint', 'elbow joint', 'shoulder joint', 'tumor', 'benign', 'malignant', 'osteochondroma', 'multiple osteochondromas', 'simple bone cyst', 'giant cell tumor', 'osteofibroma', 'synovial osteochondroma', 'other bt', 'osteosarcoma', 'other mt', 'upper limb', 'lower limb', 'pelvis', 'frontal', 'lateral', 'oblique']
+Using: {'image id': 'image id', 'center': 'center', 'tumor': 'tumor', 'benign': 'benign', 'malignant': 'malignant'} | age: age | gender: gender
+View tags   : ['frontal', 'lateral', 'oblique']
+Region tags : ['upper limb', 'lower limb', 'pelvis']
+Subtype tags: ['osteochondroma', 'multiple osteochondromas', 'simple bone cyst', 'giant cell tumor', 'osteofibroma', 'synovial osteochondroma', 'other bt', 'osteosarcoma', 'other mt']
+Site tags   : ['hand', 'ulna', 'radius', 'humerus', 'foot', 'tibia', 'fibula', 'femur', 'hip bone', 'ankle joint', 'knee joint', 'hip joint', 'wrist joint', 'elbow joint', 'shoulder joint'] (anything not recognised lands here; check the list)
+
+Counts by center (yours):
+         normal  benign  malignant
+center                           
+1         1593    1110        235
+2          259     214         76
+3           27     201         31
+  center 1: paper (1593, 1110, 235)  yours (1593, 1110, 235)  OK
+  center 2: paper (259, 214, 76)  yours (259, 214, 76)  OK
+  center 3: paper (27, 201, 31)  yours (27, 201, 31)  OK
+All counts match the paper.
+
+Wrote <PROJECT>\out\meta.csv  (3746 rows, 1128 coarse groups, 1326 fine groups)

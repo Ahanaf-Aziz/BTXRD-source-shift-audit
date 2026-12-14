@@ -1,0 +1,22 @@
+{
+ "exact": {
+  "pairs": 21,
+  "images": 42,
+  "max_abs_change": 0.006564693838649438
+ },
+ "r098": {
+  "pairs": 37,
+  "images": 68,
+  "max_abs_change": 0.006564693838649438
+ },
+ "r098_or_hash4": {
+  "pairs": 48,
+  "images": 89,
+  "max_abs_change": 0.006564693838649438
+ },
+ "r097_or_hash4": {
+  "pairs": 95,
+  "images": 152,
+  "max_abs_change": 0.006925745825317131
+ }
+}

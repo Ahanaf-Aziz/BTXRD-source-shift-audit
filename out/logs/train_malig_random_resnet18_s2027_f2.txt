@@ -1,0 +1,27 @@
+--- train_malig_random_resnet18_s2027_f2: data folder <PROJECT>\BTXRD | output folder <PROJECT>\out
+malig_random_resnet18_s2027_f2: train 1121  val 373  test 373 (0 out-of-source)
+Device: cuda | NVIDIA GeForce RTX 5050 Laptop GPU
+<PROJECT>\btxrd_audit\04_train.py:93: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+  epoch  1  loss 0.8002  val AUC 0.6843  (12s)
+  epoch  2  loss 0.6700  val AUC 0.7996  (15s)
+  epoch  3  loss 0.6025  val AUC 0.8279  (18s)
+  epoch  4  loss 0.5667  val AUC 0.8039  (22s)
+  epoch  5  loss 0.4836  val AUC 0.8444  (25s)
+  epoch  6  loss 0.5242  val AUC 0.8420  (28s)
+  epoch  7  loss 0.4444  val AUC 0.8792  (32s)
+  epoch  8  loss 0.4076  val AUC 0.8631  (35s)
+  epoch  9  loss 0.4156  val AUC 0.8944  (38s)
+  epoch 10  loss 0.3456  val AUC 0.8778  (42s)
+  epoch 11  loss 0.3176  val AUC 0.8798  (45s)
+  epoch 12  loss 0.2779  val AUC 0.8962  (48s)
+  epoch 13  loss 0.2169  val AUC 0.9132  (52s)
+  epoch 14  loss 0.2007  val AUC 0.9028  (55s)
+  epoch 15  loss 0.1860  val AUC 0.8996  (58s)
+  epoch 16  loss 0.1407  val AUC 0.9035  (61s)
+  epoch 17  loss 0.1170  val AUC 0.9048  (65s)
+  epoch 18  loss 0.1192  val AUC 0.9058  (68s)
+  epoch 19  loss 0.1075  val AUC 0.9074  (71s)
+  epoch 20  loss 0.1153  val AUC 0.9062  (75s)
+  test AUC in_source      0.8849  (n=373)
+Wrote <PROJECT>\out\preds\malig_random_resnet18_s2027_f2.csv

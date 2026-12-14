@@ -1,0 +1,15 @@
+python 3.14.6
+system Windows 11
+torch 2.14.1+cu130
+torchvision 0.29.1+cu130
+cuda available True
+gpu NVIDIA GeForce RTX 5050 Laptop GPU
+gpu memory 7.9 GB
+cuda build 13.0
+numpy 2.5.2
+pandas 3.0.6
+sklearn 1.9.1
+PIL 12.3.0
+matplotlib 3.11.2
+openpyxl 3.1.5
+OK: 10 training steps at batch 32, 320px took 16.5s, peak GPU memory 0.9 GB

@@ -1,0 +1,25 @@
+condition,subset,n,classes,balanced_acc,auc,shuffled_balanced_acc,shuffled_auc,balanced_acc_lo,balanced_acc_hi,auc_lo,auc_hi
+shape,"all images, 3 sources",3746,3,0.7627,0.8721,0.3323,0.4926,0.7365,0.7881,0.8536,0.8886
+shape,"normal images only, center 1 vs 2",1852,2,0.8651,0.9316,0.5029,0.5008,0.8214,0.9008,0.9048,0.9537
+shape,"tumor images only, 3 sources",1867,3,0.7026,0.8307,0.3328,0.4969,0.6693,0.734,0.8064,0.8551
+full,"all images, 3 sources",3746,3,0.7249,0.9102,0.3297,0.4971,0.7006,0.7514,0.8987,0.9208
+full,"normal images only, center 1 vs 2",1852,2,0.8548,0.9517,0.4904,0.4857,0.8231,0.8874,0.9343,0.9672
+full,"tumor images only, 3 sources",1867,3,0.7121,0.8887,0.3277,0.4934,0.679,0.7424,0.871,0.9051
+thumb,"all images, 3 sources",3746,3,0.6154,0.8409,0.3337,0.502,0.59,0.6441,0.826,0.8567
+thumb,"normal images only, center 1 vs 2",1852,2,0.7772,0.8857,0.4977,0.5032,0.7417,0.8104,0.8579,0.9091
+thumb,"tumor images only, 3 sources",1867,3,0.6262,0.8349,0.3363,0.4978,0.5956,0.6593,0.8156,0.8532
+border,"all images, 3 sources",3746,3,0.7045,0.8632,0.3406,0.5085,0.6788,0.7317,0.8469,0.8793
+border,"normal images only, center 1 vs 2",1852,2,0.7808,0.8885,0.4998,0.4907,0.75,0.8122,0.8679,0.9109
+border,"tumor images only, 3 sources",1867,3,0.6923,0.8569,0.3369,0.509,0.6618,0.7208,0.8371,0.8775
+nolesion,"all images, 3 sources",3746,3,0.7257,0.9062,0.3339,0.4956,0.7007,0.7523,0.8942,0.9182
+nolesion,"normal images only, center 1 vs 2",1852,2,0.8548,0.9517,0.4904,0.4857,0.8228,0.8878,0.9341,0.9686
+nolesion,"tumor images only, 3 sources",1867,3,0.7046,0.8836,0.335,0.4971,0.6745,0.7354,0.8677,0.9
+full_nopad,"all images, 3 sources",3746,3,0.7619,0.9206,0.3342,0.4977,0.7335,0.7852,0.9076,0.9309
+full_nopad,"normal images only, center 1 vs 2",1852,2,0.8632,0.9576,0.5019,0.5035,0.8331,0.8939,0.9432,0.9698
+full_nopad,"tumor images only, 3 sources",1867,3,0.7441,0.9086,0.3356,0.5007,0.7146,0.7743,0.8935,0.9236
+thumb_nopad,"all images, 3 sources",3746,3,0.6596,0.8715,0.3358,0.5027,0.6343,0.6824,0.8584,0.8835
+thumb_nopad,"normal images only, center 1 vs 2",1852,2,0.7814,0.9108,0.4956,0.5022,0.7458,0.8161,0.8855,0.9344
+thumb_nopad,"tumor images only, 3 sources",1867,3,0.659,0.8562,0.3352,0.4994,0.6274,0.6913,0.8377,0.8755
+border_nopad,"all images, 3 sources",3746,3,0.7492,0.9084,0.3357,0.5022,0.7259,0.7729,0.8965,0.9193
+border_nopad,"normal images only, center 1 vs 2",1852,2,0.8183,0.921,0.4991,0.4954,0.7837,0.8526,0.8963,0.9429
+border_nopad,"tumor images only, 3 sources",1867,3,0.7428,0.8985,0.3412,0.5123,0.7171,0.7687,0.8828,0.9146

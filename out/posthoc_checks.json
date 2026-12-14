@@ -1,0 +1,455 @@
+{
+ "temperature_scaling": {
+  "tumor_resnet18": {
+   "temperatures": [
+    2.237,
+    2.154,
+    2.28,
+    2.345,
+    2.285
+   ],
+   "home_ece_one_pass": 0.1081,
+   "home_ece_scaled": 0.0533,
+   "unseen_ece_one_pass": 0.2277,
+   "unseen_ece_scaled": 0.1183
+  },
+  "tumor_densenet121": {
+   "temperatures": [
+    2.041,
+    1.89,
+    1.912,
+    2.053,
+    1.995
+   ],
+   "home_ece_one_pass": 0.0874,
+   "home_ece_scaled": 0.0431,
+   "unseen_ece_one_pass": 0.1702,
+   "unseen_ece_scaled": 0.087
+  },
+  "malig_resnet18": {
+   "temperatures": [
+    1.743,
+    1.729,
+    1.941,
+    1.817,
+    1.687
+   ],
+   "home_ece_one_pass": 0.0818,
+   "home_ece_scaled": 0.0678,
+   "unseen_ece_one_pass": 0.1981,
+   "unseen_ece_scaled": 0.1233
+  },
+  "malig_densenet121": {
+   "temperatures": [
+    1.569,
+    1.667,
+    1.797,
+    1.776,
+    1.665
+   ],
+   "home_ece_one_pass": 0.0767,
+   "home_ece_scaled": 0.0664,
+   "unseen_ece_one_pass": 0.1584,
+   "unseen_ece_scaled": 0.0917
+  }
+ },
+ "five_model_average_unseen": {
+  "tumor_resnet18": {
+   "n_images": 808,
+   "accuracy": 0.6646,
+   "ece": 0.1385,
+   "error_detection_auroc_entropy": 0.6319,
+   "error_detection_auroc_model_disagreement": 0.5902,
+   "error_pct_most_certain_20": 16.0
+  },
+  "tumor_densenet121": {
+   "n_images": 808,
+   "accuracy": 0.7314,
+   "ece": 0.0791,
+   "error_detection_auroc_entropy": 0.7246,
+   "error_detection_auroc_model_disagreement": 0.6863,
+   "error_pct_most_certain_20": 6.2
+  },
+  "malig_resnet18": {
+   "n_images": 522,
+   "accuracy": 0.7165,
+   "ece": 0.0644,
+   "error_detection_auroc_entropy": 0.6515,
+   "error_detection_auroc_model_disagreement": 0.5128,
+   "error_pct_most_certain_20": 16.3
+  },
+  "malig_densenet121": {
+   "n_images": 522,
+   "accuracy": 0.7816,
+   "ece": 0.0675,
+   "error_detection_auroc_entropy": 0.6703,
+   "error_detection_auroc_model_disagreement": 0.6497,
+   "error_pct_most_certain_20": 6.7
+  }
+ },
+ "single_model_mc_unseen": {
+  "tumor_resnet18": {
+   "accuracy": 0.6366,
+   "ece": 0.2055,
+   "error_detection_auroc": 0.6302,
+   "error_pct_most_certain_20": 18.1
+  },
+  "tumor_densenet121": {
+   "accuracy": 0.7057,
+   "ece": 0.1535,
+   "error_detection_auroc": 0.6988,
+   "error_pct_most_certain_20": 7.5
+  },
+  "malig_resnet18": {
+   "accuracy": 0.6567,
+   "ece": 0.1648,
+   "error_detection_auroc": 0.6335,
+   "error_pct_most_certain_20": 22.5
+  },
+  "malig_densenet121": {
+   "accuracy": 0.728,
+   "ece": 0.1334,
+   "error_detection_auroc": 0.676,
+   "error_pct_most_certain_20": 12.3
+  }
+ },
+ "single_model_mc_home": {
+  "tumor_resnet18": {
+   "error_pct_most_certain_20": 5.4
+  },
+  "tumor_densenet121": {
+   "error_pct_most_certain_20": 3.1
+  },
+  "malig_resnet18": {
+   "error_pct_most_certain_20": 4.4
+  },
+  "malig_densenet121": {
+   "error_pct_most_certain_20": 1.9
+  }
+ },
+ "grouped_resnet18_perfold_mean_auc": {
+  "tumor_C2": {
+   "pooled_out_of_fold": 0.8688,
+   "mean_of_folds": 0.8707
+  },
+  "tumor_C3": {
+   "pooled_out_of_fold": 0.7554,
+   "mean_of_folds": 0.7496
+  },
+  "malig_C2": {
+   "pooled_out_of_fold": 0.8266,
+   "mean_of_folds": 0.8097
+  },
+  "malig_C3": {
+   "pooled_out_of_fold": 0.7004,
+   "mean_of_folds": 0.7453
+  }
+ },
+ "split_duplicate_pairs": [
+  {
+   "pair": [
+    "IMG000430.jpeg",
+    "IMG000765.jpeg"
+   ],
+   "same_group": false,
+   "differs": {
+    "age": [
+     "14",
+     "15"
+    ],
+    "gender": [
+     "F",
+     "M"
+    ]
+   }
+  },
+  {
+   "pair": [
+    "IMG000591.jpeg",
+    "IMG003456.jpeg"
+   ],
+   "same_group": false,
+   "differs": {
+    "age": [
+     "80",
+     "84"
+    ],
+    "cls3": [
+     "1",
+     "0"
+    ],
+    "view": [
+     "frontal",
+     "oblique"
+    ],
+    "subtype": [
+     "osteochondroma",
+     "none"
+    ],
+    "site": [
+     "tibia",
+     "none"
+    ]
+   }
+  },
+  {
+   "pair": [
+    "IMG001721.jpeg",
+    "IMG001799.jpeg"
+   ],
+   "same_group": false,
+   "differs": {
+    "age": [
+     "20",
+     "38"
+    ],
+    "view": [
+     "frontal",
+     "lateral"
+    ]
+   }
+  },
+  {
+   "pair": [
+    "IMG001722.jpeg",
+    "IMG001836.jpeg"
+   ],
+   "same_group": false,
+   "differs": {
+    "age": [
+     "20",
+     "66"
+    ]
+   }
+  },
+  {
+   "pair": [
+    "IMG001733.jpeg",
+    "IMG001766.jpeg"
+   ],
+   "same_group": false,
+   "differs": {
+    "age": [
+     "22",
+     "24"
+    ],
+    "gender": [
+     "M",
+     "F"
+    ]
+   }
+  },
+  {
+   "pair": [
+    "IMG001734.jpeg",
+    "IMG001789.jpeg"
+   ],
+   "same_group": false,
+   "differs": {
+    "age": [
+     "22",
+     "34"
+    ],
+    "view": [
+     "frontal",
+     "lateral"
+    ]
+   }
+  },
+  {
+   "pair": [
+    "IMG003668.jpeg",
+    "IMG003686.jpeg"
+   ],
+   "same_group": false,
+   "differs": {
+    "age": [
+     "5",
+     "6"
+    ]
+   }
+  },
+  {
+   "pair": [
+    "IMG003669.jpeg",
+    "IMG003685.jpeg"
+   ],
+   "same_group": false,
+   "differs": {
+    "age": [
+     "5",
+     "6"
+    ]
+   }
+  }
+ ],
+ "split_duplicate_summary": {
+  "n_pairs": 8,
+  "n_age_differs": 8,
+  "n_sex_differs": 2,
+  "n_label_differs": 1,
+  "age_gap_min": 1,
+  "age_gap_max": 46
+ },
+ "error_share_most_certain_fifth": {
+  "models_larger_unseen": 19,
+  "models": 20
+ },
+ "random_overlap_three_training_folds_pct": 82.2477,
+ "adults_tumor_specificity": {
+  "resnet18": {
+   "home_pooled": 0.5718,
+   "unseen_mean_of_models": 0.2162
+  },
+  "densenet121": {
+   "home_pooled": 0.6957,
+   "unseen_mean_of_models": 0.3211
+  }
+ },
+ "grouped_minus_c1_auc": {
+  "tumor": {
+   "C1": 0.0328,
+   "C2": 0.1571,
+   "C3": 0.1938
+  },
+  "malig": {
+   "C1": 0.0227,
+   "C2": 0.1394,
+   "C3": 0.0675
+  }
+ },
+ "cutoff_from_other_four_models": {
+  "tumor_resnet18": {
+   "home_sensitivity": 0.9004,
+   "home_specificity": 0.5693,
+   "unseen_sensitivity": 0.9126,
+   "unseen_specificity": 0.1818
+  },
+  "tumor_densenet121": {
+   "home_sensitivity": 0.9019,
+   "home_specificity": 0.6823,
+   "unseen_sensitivity": 0.9161,
+   "unseen_specificity": 0.2657
+  },
+  "malig_resnet18": {
+   "home_sensitivity": 0.8723,
+   "home_specificity": 0.5847,
+   "unseen_sensitivity": 0.8224,
+   "unseen_specificity": 0.3918
+  },
+  "malig_densenet121": {
+   "home_sensitivity": 0.8894,
+   "home_specificity": 0.7892,
+   "unseen_sensitivity": 0.7477,
+   "unseen_specificity": 0.5711
+  }
+ },
+ "specificity_intervals": {
+  "tumor_resnet18": {
+   "home": {
+    "specificity": 0.5656,
+    "lo": 0.5016,
+    "hi": 0.6416,
+    "replicates_without_negatives": 0
+   },
+   "C2": {
+    "specificity": 0.1853,
+    "lo": 0.1384,
+    "hi": 0.25,
+    "replicates_without_negatives": 0
+   },
+   "C3": {
+    "specificity": 0.0963,
+    "lo": 0.0222,
+    "hi": 0.2077,
+    "replicates_without_negatives": 0
+   }
+  },
+  "tumor_densenet121": {
+   "home": {
+    "specificity": 0.6805,
+    "lo": 0.6278,
+    "hi": 0.7367,
+    "replicates_without_negatives": 0
+   },
+   "C2": {
+    "specificity": 0.2656,
+    "lo": 0.2097,
+    "hi": 0.3426,
+    "replicates_without_negatives": 0
+   },
+   "C3": {
+    "specificity": 0.1556,
+    "lo": 0.0509,
+    "hi": 0.3,
+    "replicates_without_negatives": 0
+   }
+  },
+  "malig_resnet18": {
+   "home": {
+    "specificity": 0.5829,
+    "lo": 0.4495,
+    "hi": 0.7553,
+    "replicates_without_negatives": 0
+   },
+   "C2": {
+    "specificity": 0.3402,
+    "lo": 0.2139,
+    "hi": 0.537,
+    "replicates_without_negatives": 0
+   },
+   "C3": {
+    "specificity": 0.3582,
+    "lo": 0.1938,
+    "hi": 0.5426,
+    "replicates_without_negatives": 0
+   }
+  },
+  "malig_densenet121": {
+   "home": {
+    "specificity": 0.7973,
+    "lo": 0.6568,
+    "hi": 0.855,
+    "replicates_without_negatives": 0
+   },
+   "C2": {
+    "specificity": 0.5748,
+    "lo": 0.3698,
+    "hi": 0.6781,
+    "replicates_without_negatives": 0
+   },
+   "C3": {
+    "specificity": 0.5811,
+    "lo": 0.3888,
+    "hi": 0.6876,
+    "replicates_without_negatives": 0
+   }
+  }
+ },
+ "ranges": {
+  "temperature": [
+   1.569,
+   2.345
+  ],
+  "home_ece_scaled": [
+   0.0431,
+   0.0678
+  ],
+  "unseen_ece_one_pass": [
+   0.1584,
+   0.2277
+  ],
+  "unseen_ece_scaled": [
+   0.087,
+   0.1233
+  ],
+  "ensemble_error_pct_most_certain_20": [
+   6.2,
+   16.3
+  ],
+  "ensemble_error_detection_auroc": [
+   0.6319,
+   0.7246
+  ]
+ }
+}

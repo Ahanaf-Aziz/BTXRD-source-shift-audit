@@ -1,0 +1,13 @@
+# Exact versions used for the paper (Windows 11, Python 3.14.6, NVIDIA RTX 5050, CUDA build 13.0).
+# Install torch and torchvision from the PyTorch index for your CUDA version first, for example:
+#   pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cu130
+# Re-running only 06_evaluate.py needs numpy, pandas, scikit-learn and matplotlib (no GPU, no images).
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.5.2
+pandas==3.0.6
+scikit-learn==1.9.1
+scipy==1.18.1
+pillow==12.3.0
+matplotlib==3.11.2
+openpyxl==3.1.5

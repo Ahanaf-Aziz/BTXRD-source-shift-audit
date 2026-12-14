@@ -1,0 +1,157 @@
+--- step9_duplicates: data folder <PROJECT>/BTXRD | output folder <PROJECT>/out
+{
+  "labels": "cls3: 0 normal, 1 benign, 2 malignant",
+  "exact_duplicates": {
+    "pairs": 21,
+    "images": 42,
+    "label_conflict": 2,
+    "same_pseudo_patient_group": 12,
+    "split_by_random_folds": 15,
+    "split_by_grouped_folds": 8,
+    "split_by_c1_folds": 2,
+    "split_by_official": 7
+  },
+  "near_duplicates_r0.98": {
+    "pairs": 37,
+    "images": 68,
+    "label_conflict": 4,
+    "same_pseudo_patient_group": 22,
+    "split_by_random_folds": 27,
+    "split_by_grouped_folds": 13,
+    "split_by_c1_folds": 6,
+    "split_by_official": 11,
+    "exact_duplicate": 21
+  },
+  "near_duplicates_r0.98_not_exact": {
+    "pairs": 16,
+    "images": 26,
+    "label_conflict": 2,
+    "same_pseudo_patient_group": 10,
+    "split_by_random_folds": 12,
+    "split_by_grouped_folds": 5,
+    "split_by_c1_folds": 4,
+    "split_by_official": 4,
+    "exact_duplicate": 0
+  }
+}
+
+Exact duplicate pairs (cls3: 0 normal, 1 benign, 2 malignant):
+       image_a        image_b  center_a  center_b  label_a  label_b  label_conflict  same_pseudo_patient_group  split_by_random_folds  split_by_grouped_folds  split_by_c1_folds  split_by_official
+IMG000245.jpeg IMG000683.jpeg         1         1        1        1           False                       True                   True                   False              False               True
+IMG000415.jpeg IMG000497.jpeg         1         1        1        1           False                       True                   True                   False              False              False
+IMG000430.jpeg IMG000765.jpeg         1         1        1        1           False                      False                  False                    True               True               True
+IMG000591.jpeg IMG003456.jpeg         1         1        1        0            True                      False                   True                    True               True               True
+IMG000707.jpeg IMG003346.jpeg         1         1        1        0            True                      False                   True                   False              False              False
+IMG001673.jpeg IMG001683.jpeg         3         3        2        2           False                       True                   True                   False              False              False
+IMG001721.jpeg IMG001799.jpeg         3         3        1        1           False                      False                   True                    True              False              False
+IMG001722.jpeg IMG001836.jpeg         3         3        1        1           False                      False                   True                    True              False              False
+IMG001733.jpeg IMG001766.jpeg         3         3        1        1           False                      False                   True                    True              False              False
+IMG001734.jpeg IMG001789.jpeg         3         3        1        1           False                      False                   True                    True              False              False
+IMG001873.jpeg IMG003324.jpeg         1         1        0        0           False                       True                   True                   False              False              False
+IMG001948.jpeg IMG002166.jpeg         1         1        0        0           False                       True                   True                   False              False               True
+IMG001950.jpeg IMG002173.jpeg         1         1        0        0           False                       True                  False                   False              False              False
+IMG001951.jpeg IMG002167.jpeg         1         1        0        0           False                       True                  False                   False              False              False
+IMG001952.jpeg IMG002168.jpeg         1         1        0        0           False                       True                   True                   False              False               True
+IMG001953.jpeg IMG002169.jpeg         1         1        0        0           False                       True                  False                   False              False              False
+IMG001954.jpeg IMG002170.jpeg         1         1        0        0           False                       True                   True                   False              False              False
+IMG001955.jpeg IMG002171.jpeg         1         1        0        0           False                       True                   True                   False              False               True
+IMG001956.jpeg IMG002172.jpeg         1         1        0        0           False                       True                  False                   False              False              False
+IMG003668.jpeg IMG003686.jpeg         2         2        0        0           False                      False                   True                    True              False               True
+IMG003669.jpeg IMG003685.jpeg         2         2        0        0           False                      False                  False                    True              False              False
+
+AUC with the exact duplicates removed from the test sets:
+ task        arch  regime          role  n_all  n_without  auc_all  auc_without_duplicates  change
+malig densenet121      c1     in_source   1345       1337   0.9107                  0.9107 -0.0000
+malig densenet121      c1 out_of_source    522        512   0.7305                  0.7239 -0.0066
+malig    resnet18      c1     in_source   1345       1337   0.8796                  0.8796  0.0000
+malig    resnet18      c1 out_of_source    522        512   0.6744                  0.6684 -0.0060
+malig    resnet18 grouped     in_source   1867       1849   0.8734                  0.8726 -0.0008
+malig    resnet18  random     in_source   1867       1849   0.9083                  0.9074 -0.0009
+tumor densenet121      c1     in_source   2938       2910   0.9017                  0.9030  0.0013
+tumor densenet121      c1 out_of_source    808        794   0.7674                  0.7661 -0.0013
+tumor    resnet18      c1     in_source   2938       2910   0.8752                  0.8761  0.0009
+tumor    resnet18      c1 out_of_source    808        794   0.6759                  0.6740 -0.0019
+tumor    resnet18 grouped     in_source   3746       3704   0.9022                  0.9024  0.0003
+tumor    resnet18  random     in_source   3746       3704   0.9199                  0.9197 -0.0002
+
+Wrote duplicates.csv, near_duplicates.csv and duplicates_report.json in <PROJECT>/out
+--- step9_duplicates: data folder <PROJECT>/BTXRD | output folder <PROJECT>/out
+{
+  "labels": "cls3: 0 normal, 1 benign, 2 malignant",
+  "exact_duplicates": {
+    "pairs": 21,
+    "images": 42,
+    "cross_center": 0,
+    "label_conflict": 2,
+    "same_pseudo_patient_group": 12,
+    "split_by_random_folds": 15,
+    "split_by_grouped_folds": 8,
+    "split_by_c1_folds": 2,
+    "split_by_official": 7
+  },
+  "near_duplicates_r0.98": {
+    "pairs": 37,
+    "images": 68,
+    "cross_center": 0,
+    "label_conflict": 4,
+    "same_pseudo_patient_group": 22,
+    "split_by_random_folds": 27,
+    "split_by_grouped_folds": 13,
+    "split_by_c1_folds": 6,
+    "split_by_official": 11,
+    "exact_duplicate": 21
+  },
+  "near_duplicates_r0.98_not_exact": {
+    "pairs": 16,
+    "images": 26,
+    "cross_center": 0,
+    "label_conflict": 2,
+    "same_pseudo_patient_group": 10,
+    "split_by_random_folds": 12,
+    "split_by_grouped_folds": 5,
+    "split_by_c1_folds": 4,
+    "split_by_official": 4,
+    "exact_duplicate": 0
+  }
+}
+
+Exact duplicate pairs (cls3: 0 normal, 1 benign, 2 malignant):
+       image_a        image_b  center_a  center_b  cross_center  label_a  label_b  label_conflict  same_pseudo_patient_group  split_by_random_folds  split_by_grouped_folds  split_by_c1_folds  split_by_official
+IMG000245.jpeg IMG000683.jpeg         1         1         False        1        1           False                       True                   True                   False              False               True
+IMG000415.jpeg IMG000497.jpeg         1         1         False        1        1           False                       True                   True                   False              False              False
+IMG000430.jpeg IMG000765.jpeg         1         1         False        1        1           False                      False                  False                    True               True               True
+IMG000591.jpeg IMG003456.jpeg         1         1         False        1        0            True                      False                   True                    True               True               True
+IMG000707.jpeg IMG003346.jpeg         1         1         False        1        0            True                      False                   True                   False              False              False
+IMG001673.jpeg IMG001683.jpeg         3         3         False        2        2           False                       True                   True                   False              False              False
+IMG001721.jpeg IMG001799.jpeg         3         3         False        1        1           False                      False                   True                    True              False              False
+IMG001722.jpeg IMG001836.jpeg         3         3         False        1        1           False                      False                   True                    True              False              False
+IMG001733.jpeg IMG001766.jpeg         3         3         False        1        1           False                      False                   True                    True              False              False
+IMG001734.jpeg IMG001789.jpeg         3         3         False        1        1           False                      False                   True                    True              False              False
+IMG001873.jpeg IMG003324.jpeg         1         1         False        0        0           False                       True                   True                   False              False              False
+IMG001948.jpeg IMG002166.jpeg         1         1         False        0        0           False                       True                   True                   False              False               True
+IMG001950.jpeg IMG002173.jpeg         1         1         False        0        0           False                       True                  False                   False              False              False
+IMG001951.jpeg IMG002167.jpeg         1         1         False        0        0           False                       True                  False                   False              False              False
+IMG001952.jpeg IMG002168.jpeg         1         1         False        0        0           False                       True                   True                   False              False               True
+IMG001953.jpeg IMG002169.jpeg         1         1         False        0        0           False                       True                  False                   False              False              False
+IMG001954.jpeg IMG002170.jpeg         1         1         False        0        0           False                       True                   True                   False              False              False
+IMG001955.jpeg IMG002171.jpeg         1         1         False        0        0           False                       True                   True                   False              False               True
+IMG001956.jpeg IMG002172.jpeg         1         1         False        0        0           False                       True                  False                   False              False              False
+IMG003668.jpeg IMG003686.jpeg         2         2         False        0        0           False                      False                   True                    True              False               True
+IMG003669.jpeg IMG003685.jpeg         2         2         False        0        0           False                      False                  False                    True              False              False
+
+AUC with the exact duplicates removed from the test sets:
+ task        arch  regime          role  n_all  n_without  auc_all  auc_without_duplicates  change
+malig densenet121      c1     in_source   1345       1337   0.9107                  0.9107 -0.0000
+malig densenet121      c1 out_of_source    522        512   0.7305                  0.7239 -0.0066
+malig    resnet18      c1     in_source   1345       1337   0.8796                  0.8796  0.0000
+malig    resnet18      c1 out_of_source    522        512   0.6744                  0.6684 -0.0060
+malig    resnet18 grouped     in_source   1867       1849   0.8734                  0.8726 -0.0008
+malig    resnet18  random     in_source   1867       1849   0.9083                  0.9074 -0.0009
+tumor densenet121      c1     in_source   2938       2910   0.9017                  0.9030  0.0013
+tumor densenet121      c1 out_of_source    808        794   0.7674                  0.7661 -0.0013
+tumor    resnet18      c1     in_source   2938       2910   0.8752                  0.8761  0.0009
+tumor    resnet18      c1 out_of_source    808        794   0.6759                  0.6740 -0.0019
+tumor    resnet18 grouped     in_source   3746       3704   0.9022                  0.9024  0.0003
+tumor    resnet18  random     in_source   3746       3704   0.9199                  0.9197 -0.0002
+
+Wrote duplicates.csv, near_duplicates.csv and duplicates_report.json in <PROJECT>/out

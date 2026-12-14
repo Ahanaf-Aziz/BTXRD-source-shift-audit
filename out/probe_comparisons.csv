@@ -1,0 +1,55 @@
+subset,comparison,metric,difference,lo,hi,verdict
+"all images, 3 sources",shape minus full,balanced_acc,0.0378785562305074,0.0028928548697045283,0.07298229953214923,difference detected (interval excludes zero)
+"all images, 3 sources",shape minus full,auc,-0.03813295453406518,-0.05826357972554793,-0.01846290369673689,difference detected (interval excludes zero)
+"all images, 3 sources",thumb minus full,balanced_acc,-0.10948134769402729,-0.14264606323885873,-0.0749805324004763,difference detected (interval excludes zero)
+"all images, 3 sources",thumb minus full,auc,-0.06928653502616355,-0.08586754283355034,-0.053708987183332106,difference detected (interval excludes zero)
+"all images, 3 sources",border minus full,balanced_acc,-0.02036969046979209,-0.05063213514287978,0.012027736486530967,no difference detected
+"all images, 3 sources",border minus full,auc,-0.04700523540422097,-0.06348559339543916,-0.03136867240503863,difference detected (interval excludes zero)
+"all images, 3 sources",nolesion minus full,balanced_acc,0.0008384791498095012,-0.024732041689020788,0.02721852979485613,no difference detected
+"all images, 3 sources",nolesion minus full,auc,-0.004040635840185103,-0.013926574856791798,0.006514221718013751,no difference detected
+"all images, 3 sources",full_nopad minus full,balanced_acc,0.03702004710273954,0.01065329207225985,0.06468572242240908,difference detected (interval excludes zero)
+"all images, 3 sources",full_nopad minus full,auc,0.01039614690375612,0.0010372691539181913,0.021891001510222795,difference detected (interval excludes zero)
+"all images, 3 sources",thumb_nopad minus full,balanced_acc,-0.06525609311043812,-0.09602656809442468,-0.0316386796202279,difference detected (interval excludes zero)
+"all images, 3 sources",thumb_nopad minus full,auc,-0.03869121943577969,-0.05356296580506424,-0.02325288530647972,difference detected (interval excludes zero)
+"all images, 3 sources",border_nopad minus full,balanced_acc,0.024325470285139428,-0.006726403072286574,0.05522790982228528,no difference detected
+"all images, 3 sources",border_nopad minus full,auc,-0.0018185641863142088,-0.014955518597048755,0.012158182932175644,no difference detected
+"all images, 3 sources",thumb_nopad minus thumb,balanced_acc,0.04422525458358917,0.013538701193309539,0.07573466678850437,difference detected (interval excludes zero)
+"all images, 3 sources",thumb_nopad minus thumb,auc,0.030595315590383865,0.014235650952429785,0.0470828826621664,difference detected (interval excludes zero)
+"all images, 3 sources",border_nopad minus border,balanced_acc,0.04469516075493152,0.01517082095898902,0.07239722980752487,difference detected (interval excludes zero)
+"all images, 3 sources",border_nopad minus border,auc,0.04518667121790676,0.02846388431867935,0.06176791300511229,difference detected (interval excludes zero)
+"normal images only, center 1 vs 2",shape minus full,balanced_acc,0.010266925521162817,-0.04315301958575106,0.06191300512593391,no difference detected
+"normal images only, center 1 vs 2",shape minus full,auc,-0.020058799719816722,-0.04875035300092683,0.010694388291987445,no difference detected
+"normal images only, center 1 vs 2",thumb minus full,balanced_acc,-0.07761150981489973,-0.11694589643409715,-0.042582790125775205,difference detected (interval excludes zero)
+"normal images only, center 1 vs 2",thumb minus full,auc,-0.06596063375724392,-0.09044907399484864,-0.04014777943599427,difference detected (interval excludes zero)
+"normal images only, center 1 vs 2",border minus full,balanced_acc,-0.07406437914912489,-0.1094262421567621,-0.041049764030265536,difference detected (interval excludes zero)
+"normal images only, center 1 vs 2",border minus full,auc,-0.0632218174591056,-0.0865270045176075,-0.040213988029453085,difference detected (interval excludes zero)
+"normal images only, center 1 vs 2",nolesion minus full,balanced_acc,0.0,0.0,0.0,no difference detected
+"normal images only, center 1 vs 2",nolesion minus full,auc,0.0,0.0,0.0,no difference detected
+"normal images only, center 1 vs 2",full_nopad minus full,balanced_acc,0.008397016871593221,-0.02267623001977361,0.03522823393017867,no difference detected
+"normal images only, center 1 vs 2",full_nopad minus full,auc,0.005870277056717832,-0.007757497261051396,0.01964979100966592,no difference detected
+"normal images only, center 1 vs 2",thumb_nopad minus full,balanced_acc,-0.07343663275866663,-0.11492355712999021,-0.0327047513206341,difference detected (interval excludes zero)
+"normal images only, center 1 vs 2",thumb_nopad minus full,auc,-0.04088228664499849,-0.06682396958718191,-0.017210368339705306,difference detected (interval excludes zero)
+"normal images only, center 1 vs 2",border_nopad minus full,balanced_acc,-0.03658501116128243,-0.08471989269881218,0.0032679708065847107,no difference detected
+"normal images only, center 1 vs 2",border_nopad minus full,auc,-0.03064686962992036,-0.06002311858384935,-0.0037580712870259104,difference detected (interval excludes zero)
+"normal images only, center 1 vs 2",thumb_nopad minus thumb,balanced_acc,0.004174877056233095,-0.038712237645750235,0.04769699199329484,no difference detected
+"normal images only, center 1 vs 2",thumb_nopad minus thumb,auc,0.025078347112245436,-0.008096760649010937,0.05518297105329283,no difference detected
+"normal images only, center 1 vs 2",border_nopad minus border,balanced_acc,0.03747936798784246,-0.0034791857277899907,0.0705077589822514,no difference detected
+"normal images only, center 1 vs 2",border_nopad minus border,auc,0.03257494782918524,0.00500074379837699,0.05975538820093546,difference detected (interval excludes zero)
+"tumor images only, 3 sources",shape minus full,balanced_acc,-0.009476349186001709,-0.0488510244284182,0.037098706057111665,no difference detected
+"tumor images only, 3 sources",shape minus full,auc,-0.057933371582267634,-0.08737909557090245,-0.03023430680155959,difference detected (interval excludes zero)
+"tumor images only, 3 sources",thumb minus full,balanced_acc,-0.08587574242618468,-0.12708188617201158,-0.04324558401143818,difference detected (interval excludes zero)
+"tumor images only, 3 sources",thumb minus full,auc,-0.053713366663497464,-0.07683375246074015,-0.031018534051102272,difference detected (interval excludes zero)
+"tumor images only, 3 sources",border minus full,balanced_acc,-0.01975174122975687,-0.0493844922796896,0.011821768237412744,no difference detected
+"tumor images only, 3 sources",border minus full,auc,-0.03176930577062831,-0.051526790119193436,-0.012975304214502319,difference detected (interval excludes zero)
+"tumor images only, 3 sources",nolesion minus full,balanced_acc,-0.007492629150108954,-0.036052999565964985,0.023334480220869733,no difference detected
+"tumor images only, 3 sources",nolesion minus full,auc,-0.005041390420296388,-0.0198056097305867,0.010169411439125404,no difference detected
+"tumor images only, 3 sources",full_nopad minus full,balanced_acc,0.03201833098320728,0.005084026146193715,0.061993978279844084,difference detected (interval excludes zero)
+"tumor images only, 3 sources",full_nopad minus full,auc,0.01991399671938532,0.0066732833269560225,0.034404908357981275,difference detected (interval excludes zero)
+"tumor images only, 3 sources",thumb_nopad minus full,balanced_acc,-0.053085074563090195,-0.09132160145974821,-0.01732862464934279,difference detected (interval excludes zero)
+"tumor images only, 3 sources",thumb_nopad minus full,auc,-0.03244958710681611,-0.05324437555467651,-0.010905404969203206,difference detected (interval excludes zero)
+"tumor images only, 3 sources",border_nopad minus full,balanced_acc,0.03070760158953989,-0.0038349234193817607,0.06593720295969975,no difference detected
+"tumor images only, 3 sources",border_nopad minus full,auc,0.009877962609988078,-0.008042882572993394,0.029715802408893946,no difference detected
+"tumor images only, 3 sources",thumb_nopad minus thumb,balanced_acc,0.03279066786309448,-0.006031609314344934,0.06735883963737811,no difference detected
+"tumor images only, 3 sources",thumb_nopad minus thumb,auc,0.02126377955668135,0.00030113586355276273,0.041788813330195865,difference detected (interval excludes zero)
+"tumor images only, 3 sources",border_nopad minus border,balanced_acc,0.05045934281929676,0.01910533342241466,0.08088533465518899,difference detected (interval excludes zero)
+"tumor images only, 3 sources",border_nopad minus border,auc,0.04164726838061639,0.026057675377109357,0.05988792216999506,difference detected (interval excludes zero)

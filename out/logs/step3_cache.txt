@@ -1,0 +1,9 @@
+--- step3_cache: data folder <PROJECT>\BTXRD | output folder <PROJECT>\out
+500/3746
+1000/3746
+1500/3746
+2000/3746
+2500/3746
+3000/3746
+3500/3746
+Cached 3746 images at 352x352 in <PROJECT>\out\cache

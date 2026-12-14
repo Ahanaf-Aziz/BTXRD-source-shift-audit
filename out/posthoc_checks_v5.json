@@ -1,0 +1,474 @@
+{
+ "specificity_c23": {
+  "tumor_resnet18": {
+   "home": {
+    "value": 0.565599,
+    "ci": [
+     0.501608,
+     0.641563
+    ]
+   },
+   "C2": {
+    "value": 0.185328,
+    "ci": [
+     0.138401,
+     0.250009
+    ]
+   },
+   "C3": {
+    "value": 0.096296,
+    "ci": [
+     0.022222,
+     0.207708
+    ]
+   },
+   "C2C3": {
+    "value": 0.176923,
+    "ci": [
+     0.131806,
+     0.240166
+    ]
+   },
+   "home_minus_C2C3": {
+    "value": 0.388676,
+    "ci": [
+     0.330788,
+     0.450217
+    ]
+   }
+  },
+  "tumor_densenet121": {
+   "home": {
+    "value": 0.680477,
+    "ci": [
+     0.627839,
+     0.736674
+    ]
+   },
+   "C2": {
+    "value": 0.265637,
+    "ci": [
+     0.209731,
+     0.342613
+    ]
+   },
+   "C3": {
+    "value": 0.155556,
+    "ci": [
+     0.050886,
+     0.3
+    ]
+   },
+   "C2C3": {
+    "value": 0.255245,
+    "ci": [
+     0.201725,
+     0.329395
+    ]
+   },
+   "home_minus_C2C3": {
+    "value": 0.425232,
+    "ci": [
+     0.367806,
+     0.474889
+    ]
+   }
+  },
+  "malig_resnet18": {
+   "home": {
+    "value": 0.582883,
+    "ci": [
+     0.44953,
+     0.755281
+    ]
+   },
+   "C2": {
+    "value": 0.340187,
+    "ci": [
+     0.2139,
+     0.536998
+    ]
+   },
+   "C3": {
+    "value": 0.358209,
+    "ci": [
+     0.193812,
+     0.542604
+    ]
+   },
+   "C2C3": {
+    "value": 0.348916,
+    "ci": [
+     0.211149,
+     0.532261
+    ]
+   },
+   "home_minus_C2C3": {
+    "value": 0.233967,
+    "ci": [
+     0.166232,
+     0.295003
+    ]
+   }
+  },
+  "malig_densenet121": {
+   "home": {
+    "value": 0.797297,
+    "ci": [
+     0.656752,
+     0.854957
+    ]
+   },
+   "C2": {
+    "value": 0.574766,
+    "ci": [
+     0.369818,
+     0.678072
+    ]
+   },
+   "C3": {
+    "value": 0.581095,
+    "ci": [
+     0.388759,
+     0.687574
+    ]
+   },
+   "C2C3": {
+    "value": 0.577831,
+    "ci": [
+     0.38918,
+     0.672224
+    ]
+   },
+   "home_minus_C2C3": {
+    "value": 0.219466,
+    "ci": [
+     0.155118,
+     0.304578
+    ]
+   }
+  },
+  "check": "home, C2 and C3 intervals equal posthoc_checks.json specificity_intervals (Fig. 4c)"
+ },
+ "top20_error": {
+  "tumor_resnet18": {
+   "home_pct": {
+    "value": 5.436767,
+    "ci": [
+     3.163157,
+     7.535996
+    ]
+   },
+   "unseen_pct": {
+    "value": 18.148148,
+    "ci": [
+     12.831683,
+     23.947487
+    ]
+   },
+   "unseen_minus_home_pct": {
+    "value": 12.711382,
+    "ci": [
+     7.29264,
+     18.875888
+    ]
+   }
+  },
+  "tumor_densenet121": {
+   "home_pct": {
+    "value": 3.058091,
+    "ci": [
+     1.513498,
+     4.858084
+    ]
+   },
+   "unseen_pct": {
+    "value": 7.530864,
+    "ci": [
+     3.996774,
+     11.744331
+    ]
+   },
+   "unseen_minus_home_pct": {
+    "value": 4.472774,
+    "ci": [
+     0.406393,
+     8.699254
+    ]
+   }
+  },
+  "malig_resnet18": {
+   "home_pct": {
+    "value": 4.444444,
+    "ci": [
+     1.639344,
+     7.555556
+    ]
+   },
+   "unseen_pct": {
+    "value": 22.5,
+    "ci": [
+     16.699029,
+     28.543733
+    ]
+   },
+   "unseen_minus_home_pct": {
+    "value": 18.055556,
+    "ci": [
+     11.80649,
+     24.817951
+    ]
+   }
+  },
+  "malig_densenet121": {
+   "home_pct": {
+    "value": 1.851852,
+    "ci": [
+     0.363636,
+     4.469934
+    ]
+   },
+   "unseen_pct": {
+    "value": 12.307692,
+    "ci": [
+     7.766212,
+     17.425743
+    ]
+   },
+   "unseen_minus_home_pct": {
+    "value": 10.45584,
+    "ci": [
+     5.335372,
+     15.784535
+    ]
+   }
+  }
+ },
+ "seen_source_ci": {
+  "tumor": {
+   "C1": {
+    "value": 0.032781,
+    "ci": [
+     0.019931,
+     0.045692
+    ]
+   },
+   "C2": {
+    "value": 0.157108,
+    "ci": [
+     0.123032,
+     0.192242
+    ]
+   },
+   "C3": {
+    "value": 0.193774,
+    "ci": [
+     0.080137,
+     0.289057
+    ]
+   }
+  },
+  "malig": {
+   "C1": {
+    "value": 0.02273,
+    "ci": [
+     -0.007789,
+     0.057371
+    ]
+   },
+   "C2": {
+    "value": 0.1394,
+    "ci": [
+     0.080513,
+     0.201718
+    ]
+   },
+   "C3": {
+    "value": 0.067469,
+    "ci": [
+     -0.012068,
+     0.1433
+    ]
+   }
+  }
+ },
+ "five_model_spread": {
+  "tumor_resnet18": {
+   "c23_auc_per_model": [
+    0.703259,
+    0.709355,
+    0.663184,
+    0.638232,
+    0.665555
+   ],
+   "c23_auc_sd": 0.026666,
+   "c23_spec_per_model": [
+    0.20979,
+    0.227273,
+    0.132867,
+    0.129371,
+    0.185315
+   ],
+   "home_spec_pooled": 0.565599,
+   "min_spec_drop": 0.338327
+  },
+  "tumor_densenet121": {
+   "c23_auc_per_model": [
+    0.768923,
+    0.784958,
+    0.774248,
+    0.754421,
+    0.754287
+   ],
+   "c23_auc_sd": 0.011814,
+   "c23_spec_per_model": [
+    0.258741,
+    0.227273,
+    0.388112,
+    0.185315,
+    0.216783
+   ],
+   "home_spec_pooled": 0.680477,
+   "min_spec_drop": 0.292365
+  },
+  "malig_resnet18": {
+   "c23_auc_per_model": [
+    0.657426,
+    0.562977,
+    0.716158,
+    0.750434,
+    0.684968
+   ],
+   "c23_auc_sd": 0.06378,
+   "c23_spec_per_model": [
+    0.551807,
+    0.012048,
+    0.325301,
+    0.351807,
+    0.503614
+   ],
+   "home_spec_pooled": 0.582883,
+   "min_spec_drop": 0.031076
+  },
+  "malig_densenet121": {
+   "c23_auc_per_model": [
+    0.636122,
+    0.759509,
+    0.766693,
+    0.718568,
+    0.771377
+   ],
+   "c23_auc_sd": 0.050738,
+   "c23_spec_per_model": [
+    0.349398,
+    0.571084,
+    0.790361,
+    0.431325,
+    0.746988
+   ],
+   "home_spec_pooled": 0.797297,
+   "min_spec_drop": 0.006936
+  },
+  "ranges": {
+   "c23_auc_sd": [
+    0.011814,
+    0.06378
+   ],
+   "min_spec_drop_over_20": 0.006936
+  }
+ },
+ "training_label_mix": {
+  "grouped": {
+   "tumor_pct": [
+    49.8221,
+    49.8665
+   ],
+   "malignant_pct": [
+    18.3036,
+    18.3764
+   ]
+  },
+  "c1": {
+   "tumor_pct": [
+    45.7483,
+    45.8002
+   ],
+   "malignant_pct": [
+    17.4721,
+    17.4721
+   ]
+  }
+ },
+ "extra_calibration": {
+  "tumor_resnet18": {
+   "platt_ece_home": 0.05159,
+   "platt_ece_unseen": 0.12469,
+   "platt_shift_auroc": 0.588961,
+   "platt_top20_home_pct": 4.24598,
+   "platt_top20_unseen_pct": 16.666667,
+   "isotonic_ece_home": 0.046667,
+   "isotonic_ece_unseen": 0.148929,
+   "isotonic_shift_auroc": 0.574384,
+   "isotonic_top20_home_pct": 5.267275,
+   "isotonic_top20_unseen_pct": 10.493827
+  },
+  "tumor_densenet121": {
+   "platt_ece_home": 0.042302,
+   "platt_ece_unseen": 0.088791,
+   "platt_shift_auroc": 0.58227,
+   "platt_top20_home_pct": 3.229031,
+   "platt_top20_unseen_pct": 7.530864,
+   "isotonic_ece_home": 0.039083,
+   "isotonic_ece_unseen": 0.101445,
+   "isotonic_shift_auroc": 0.567381,
+   "isotonic_top20_home_pct": 3.229031,
+   "isotonic_top20_unseen_pct": 5.061728
+  },
+  "malig_resnet18": {
+   "platt_ece_home": 0.079381,
+   "platt_ece_unseen": 0.073694,
+   "platt_shift_auroc": 0.667437,
+   "platt_top20_home_pct": 1.481481,
+   "platt_top20_unseen_pct": 9.807692,
+   "isotonic_ece_home": 0.070186,
+   "isotonic_ece_unseen": 0.11732,
+   "isotonic_shift_auroc": 0.657191,
+   "isotonic_top20_home_pct": 1.851852,
+   "isotonic_top20_unseen_pct": 13.076923
+  },
+  "malig_densenet121": {
+   "platt_ece_home": 0.064329,
+   "platt_ece_unseen": 0.07941,
+   "platt_shift_auroc": 0.654791,
+   "platt_top20_home_pct": 1.481481,
+   "platt_top20_unseen_pct": 6.730769,
+   "isotonic_ece_home": 0.059661,
+   "isotonic_ece_unseen": 0.082134,
+   "isotonic_shift_auroc": 0.65131,
+   "isotonic_top20_home_pct": 2.592593,
+   "isotonic_top20_unseen_pct": 8.269231
+  },
+  "ranges_platt_and_isotonic": {
+   "ece_home": [
+    0.039083,
+    0.079381
+   ],
+   "ece_unseen": [
+    0.073694,
+    0.148929
+   ],
+   "shift_auroc": [
+    0.567381,
+    0.667437
+   ],
+   "top20_home_pct": [
+    1.481481,
+    5.267275
+   ],
+   "top20_unseen_pct": [
+    5.061728,
+    16.666667
+   ]
+  }
+ }
+}

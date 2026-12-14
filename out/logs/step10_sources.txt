@@ -1,0 +1,44 @@
+--- step10_sources: data folder <PROJECT>/BTXRD | output folder <PROJECT>/out
+Per-source description:
+                             0         1         2
+center                   1.000     2.000     3.000
+n                     2938.000   549.000   259.000
+normal                1593.000   259.000    27.000
+benign                1110.000   214.000   201.000
+malignant              235.000    76.000    31.000
+age_median              40.000    18.000    20.000
+share_under_18           0.236     0.495     0.432
+age_median_normal       44.000    25.000    30.000
+age_median_benign       37.000    16.000    19.000
+age_median_malignant    24.000    14.000    16.000
+view_frontal             0.581     0.565     0.629
+view_lateral             0.344     0.326     0.309
+view_oblique             0.075     0.109     0.062
+region_lower limb        0.657     0.576     0.614
+region_upper limb        0.289     0.346     0.328
+region_pelvis            0.054     0.078     0.058
+width_median          1720.000  1248.000   916.000
+height_median         2359.000  1612.000  1024.000
+file_kb_median         202.491   212.836    53.388
+share_stored_rgb         0.049     0.816     1.000
+
+Age check (center-1 threshold; mean over the five center-1 models):
+ task        arch      test_set   age_group  positives  negatives  sensitivity  specificity  mean_p_positive_on_negatives
+malig densenet121     in_source 18 and over        140        747        0.872        0.799                         0.139
+malig densenet121     in_source    under 18         95        363        0.932        0.806                         0.122
+malig densenet121 out_of_source 18 and over         40        199        0.680        0.633                         0.226
+malig densenet121 out_of_source    under 18         67        216        0.776        0.527                         0.310
+malig    resnet18     in_source 18 and over        140        747        0.890        0.584                         0.164
+malig    resnet18     in_source    under 18         95        363        0.909        0.585                         0.183
+malig    resnet18 out_of_source 18 and over         40        199        0.790        0.414                         0.270
+malig    resnet18 out_of_source    under 18         67        216        0.878        0.289                         0.393
+tumor densenet121     in_source 18 and over        887       1357        0.883        0.695                         0.160
+tumor densenet121     in_source    under 18        458        236        0.928        0.610                         0.209
+tumor densenet121 out_of_source 18 and over        239        185        0.890        0.321                         0.399
+tumor densenet121 out_of_source    under 18        283        101        0.941        0.135                         0.589
+tumor    resnet18     in_source 18 and over        887       1357        0.874        0.574                         0.155
+tumor    resnet18     in_source    under 18        458        236        0.943        0.525                         0.184
+tumor    resnet18 out_of_source 18 and over        239        185        0.895        0.216                         0.408
+tumor    resnet18 out_of_source    under 18        283        101        0.926        0.105                         0.607
+
+Wrote source_description.csv and age_check.csv in <PROJECT>/out

@@ -1,0 +1,64 @@
+{
+  "n_images": 3746,
+  "group_coarse": {
+    "n_groups": 1128,
+    "groups_with_2plus_images": 808,
+    "images_in_2plus_groups": 3426,
+    "largest_group": 27
+  },
+  "group_fine": {
+    "n_groups": 1326,
+    "groups_with_2plus_images": 854,
+    "images_in_2plus_groups": 3274,
+    "largest_group": 27
+  },
+  "fine_groups_with_2plus_views": 717,
+  "random_split_test_images_sharing_group_coarse": {
+    "mean": 0.8801388518024034,
+    "per_fold": [
+      0.88,
+      0.87716955941255,
+      0.8758344459279038,
+      0.8744993324432577,
+      0.8931909212283045
+    ]
+  },
+  "grouped_split_test_images_sharing_group_coarse": {
+    "mean": 0.0
+  },
+  "random_split_test_images_sharing_group_fine": {
+    "mean": 0.8264804628393414,
+    "per_fold": [
+      0.8306666666666667,
+      0.8344459279038718,
+      0.8251001335113485,
+      0.8130841121495327,
+      0.829105473965287
+    ]
+  },
+  "grouped_split_test_images_sharing_group_fine": {
+    "mean": 0.0
+  },
+  "official_split": {
+    "train": 2995,
+    "val": 751,
+    "unmatched": 0,
+    "val_images_sharing_group_coarse": 0.8655126498002663,
+    "val_images_sharing_group_fine": 0.8202396804260985
+  },
+  "label_from_source": {
+    "tumor_rate_by_center": {
+      "1": 0.45779441797140913,
+      "2": 0.5282331511839709,
+      "3": 0.8957528957528957
+    },
+    "tumor_auc_using_only_center": 0.571140360304017,
+    "tumor_accuracy_using_only_center": 0.5646022423918847,
+    "malignant_rate_by_center": {
+      "1": 0.17472118959107807,
+      "2": 0.2620689655172414,
+      "3": 0.1336206896551724
+    },
+    "malignant_auc_using_only_center": 0.5532422586520948
+  }
+}
